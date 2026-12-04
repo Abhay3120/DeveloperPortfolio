@@ -1,6 +1,6 @@
 #!/bin/bash
-# Author: Ritesh
-# Roll Number: 2601730249
+# Author: Abhay Kumar
+# Roll Number: 2601730232
 # Script: Folder Backup
 
 if [ -z "$1" ]; then
